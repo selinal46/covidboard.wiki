@@ -6,7 +6,7 @@
 5. Day2 quiz.
 
 ## Quiz Notes
-1.python open() function
+1. python open() function
 * r (read)
 * w (write)
 * a (append)
@@ -41,3 +41,6 @@
 > don't add target, the link opens in existing tab.
 * img is for images (doesn't have an end tag).
 * title (tab title).
+
+## CSS
+* Use CSS for coloring, design, font, text size, etc.
