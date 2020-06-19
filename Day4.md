@@ -12,3 +12,4 @@
 ## Google Design Web
 * Use CSS for design on the left side of the page.
 * Copy and paste the code that will be used.
+* Experiment, try different things for design.
